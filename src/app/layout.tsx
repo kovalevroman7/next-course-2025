@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import styles from "./layout.module.scss";
+import {Links} from "@/app/components/Links/Links";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -13,8 +15,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
-        {children}
+      <body className={styles.body}>
+        <header className={styles.header}>
+            <div className={styles.title}>TENNIS STORE</div>
+            <Links />
+        </header>
+        <div className={styles.content}>{children}</div>
+      <footer className={styles.footer}>
+          <div>TENNIS STORE</div>
+          <div>© Tennis store. All rights reserved.</div>
+      </footer>
       </body>
     </html>
   );
