@@ -1,0 +1,34 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px auto 0;
+}
+
+.filters {
+  width: 25%;
+  ul > li {
+    margin-bottom: 10px;
+  }
+}
+
+.filterTitle {
+  color: #a0a6b2;
+  margin-bottom: 15px;
+}
+
+.content {
+  flex: 1;
+}
+
+.gallery {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.galleryItem {
+  max-width: 300px;
+}
