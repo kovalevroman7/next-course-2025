@@ -1,0 +1,24 @@
+.titleContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 20px 0 20px;
+}
+
+.title {
+  font-weight: 600;
+}
+
+.all {
+  color: #5591f7;
+}
+
+.gallery {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.galleryItem {
+  width: 25%;
+}

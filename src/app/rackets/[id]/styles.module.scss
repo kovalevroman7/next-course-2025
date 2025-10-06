@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 20px auto 0;
+}
+
+.brand {
+  margin-bottom: 15px;
+  color: #a8aeb8;
+}
+
+.title {
+  margin-bottom: 15px;
+}
+
+.img {
+  width: calc(1200px - 300px * 2 - 20px * 2);
+
+  img {
+    width: 100%;
+  }
+}
+
+.info, .price {
+  padding-top: 100px;
+  width: 300px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+
+}
